@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      width: 320px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+    
+    .header {
+      padding: 20px;
+      text-align: center;
+    }
+    
+    .header h1 {
+      font-size: 24px;
+      margin-bottom: 5px;
+    }
+    
+    .header p {
+      font-size: 12px;
+      opacity: 0.9;
+    }
+    
+    .content {
+      background: white;
+      color: #333;
+      padding: 20px;
+      border-radius: 0 0 0 0;
+    }
+    
+    .status {
+      background: #e7f3ff;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      border-left: 4px solid #2196F3;
+    }
+    
+    .status strong {
+      color: #1976D2;
+    }
+    
+    button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    }
+    
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5);
+    }
+    
+    button:active {
+      transform: translateY(0);
+    }
+    
+    .info {
+      margin-top: 15px;
+      padding: 12px;
+      background: #fff3cd;
+      border-radius: 8px;
+      font-size: 12px;
+      line-height: 1.5;
+      border-left: 4px solid #ffc107;
+    }
+    
+    .api-info {
+      margin-top: 10px;
+      padding: 10px;
+      background: #f8f9fa;
+      border-radius: 6px;
+      font-size: 11px;
+    }
+    
+    .api-info a {
+      color: #667eea;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🔐 Captcha Auto-Fill</h1>
+    <p>Otomatik Captcha Doldurma</p>
+  </div>
+  
+  <div class="content">
+    <div class="status">
+      <strong>Durum:</strong> Aktif ✓
+    </div>
+    
+    <button id="scanBtn">🔍 Şimdi Tara</button>
+    
+    <div class="info">
+      ⚠️ Bu eklenti sadece eğitim amaçlıdır.
+    </div>
+    
+    <div class="api-info">
+      <strong>OCR API:</strong> OCR.space kullanılıyor<br>
+      <a href="https://ocr.space/ocrapi" target="_blank">Kendi API key'inizi alın →</a>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
